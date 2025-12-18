@@ -20,3 +20,33 @@ streamlit run app.py         # arayüzü başlatır
 - Etiketler heuristikten türetilir; gerçek veriyle değiştirilebilir.
 - Baseline Logistic Regression; karşılaştırma için RandomForest metrikleri de verilir.
 - Gelecek işler: gerçek dataset, model kalibrasyonu, feature ablation, trend analizi.
+
+# AI Health Assistant (ALHA)
+
+AI Health Assistant (ALHA) is an educational prototype designed to analyze general lifestyle indicators 
+using machine learning and rule-based logic.
+
+## Project Purpose
+This project was developed for educational and research purposes only.  
+It does **not** provide medical advice, diagnosis, or treatment.
+
+## Features
+- Machine learning–based lifestyle classification
+- Feature engineering including BMI calculation
+- Rule-based general lifestyle recommendations
+- FastAPI backend serving RESTful prediction endpoints
+- Web-based frontend built with HTML, CSS, and JavaScript
+
+## Technologies
+- Python, scikit-learn, Pandas, NumPy
+- FastAPI
+- HTML, CSS, JavaScript
+
+## Data & Ethics
+- Uses anonymized, non-sensitive sample data
+- No real patient data is included
+- Fully compliant with ethical and legal standards
+
+## Disclaimer
+This project is for **informational purposes only** and should not be used as a substitute 
+for professional medical advice or diagnosis.
