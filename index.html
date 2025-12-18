@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ALHA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+  <h1>ALHA</h1>
+<button onclick="toggleTheme()" style="margin-bottom:15px;">
+  🌗 Toggle Theme
+</button>
+
+  <p>AI Lifestyle Health Assistant</p>
+
+  <label>Age</label>
+  <input id="age" type="number">
+
+  <label>Daily Steps</label>
+  <input id="steps" type="number">
+
+  <label>Sleep Hours</label>
+  <input id="sleep" type="number">
+
+  <button onclick="analyze()">Analyze Health</button>
+<div style="background:#ddd; border-radius:8px; overflow:hidden;">
+  <div id="bar" style="height:20px; width:0%; background:#4f46e5;"></div>
+</div>
+
+  <div id="result">
+    Please enter your data and click Analyze.
+  </div>
+<div id="explain" style="margin-top:15px;"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
